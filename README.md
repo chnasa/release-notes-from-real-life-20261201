@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/chnasa/release-notes-from-real-life-20261201/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 [![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/chnasa/release-notes-from-real-life-20261201/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
-Release note from real life: "Bug #214: desk plant died in June. Still watered every morning." (63 characters). A deterministic Python program that writes the one-line changelog entry to `/output/entry.txt`.
+Release note from real life: "Bug #214: desk plant died in June. Marked 'working as intended'." (64 characters). A deterministic Python program that writes the one-line changelog entry to `/output/entry.txt`.
 
 ## Run it
 
